@@ -16,8 +16,6 @@ Please document your learnings here.
 
 3. How taking the time for setup helps in team atmosphere and cohesion. 
 
-**Quick notes**
-
 ## Thomas
 
 ## Nikhil
