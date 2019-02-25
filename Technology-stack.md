@@ -9,6 +9,9 @@
 - RSpec
 - Capybara
 - Rubocop 
+
+## Other
+
 - GitMoji
 - Devise gem
 
