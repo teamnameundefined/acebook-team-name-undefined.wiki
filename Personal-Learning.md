@@ -16,6 +16,12 @@ Please document your learnings here.
 
 3. How taking the time for setup helps in team atmosphere and cohesion. 
 
+**26/02/2019**
+
+1. Mobbing is great for implementing things that the group doesn't fully understand as then every member can take ownership i.e. devise gem.
+
+2. Communicating my wants and needs to the group rather than just doing what I want, when I want, as I usually would gets a better response from the group and builds trust. Also people are reasonable and understanding so I get to do it anyway, except without a feeling of guilt. 
+
 ## Thomas
 
 ## Nikhil
