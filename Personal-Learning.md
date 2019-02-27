@@ -12,7 +12,7 @@ Please document your learnings here.
 
 1. Git project and making issues to create tickets is a great resource. Good to be able to keep everything around GitHub and not managing a lot of tabs.
 
-2. GitHub repo wiki is a good tool, especially if we were to add another person to team at any time.
+2. GitHub repo wiki is a good tool, especially if we were to add another person to team at any time. Learnt to format code snippets correctly.
 
 3. How taking the time for setup helps in team atmosphere and cohesion. 
 
