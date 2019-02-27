@@ -18,7 +18,7 @@
 
 ## Configure Devise
 
-4. Define default URl options in environment files by placing the following line into 'config/environments/development.rb' before the `end`.
+4. Define default URL options in environment files by placing the following line into 'config/environments/development.rb' before the `end`.
 
    `config.action_mailer.default_url_options = { host: 'localhost', port: 3000 }`
 
