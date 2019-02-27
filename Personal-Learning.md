@@ -22,6 +22,10 @@ Please document your learnings here.
 
 2. Communicating my wants and needs to the group rather than just doing what I want, when I want, as I usually would gets a better response from the group and builds trust. Also people are reasonable and understanding so I get to do it anyway, except without a feeling of guilt. 
 
+**27/02/2019**
+
+1. Through slowly mobbing through the setup of rubocop, travis, protected branches, truncating tests on every test I have learnt that slow and steady plodding and reading docs thoroughly actually helps with working quickly as a team.
+
 ## Thomas
 
 ## Nikhil
