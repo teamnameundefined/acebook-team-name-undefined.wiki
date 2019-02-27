@@ -68,7 +68,7 @@
 
 ## Create your first user
 
-10. Make sure rails server is running then visit 'http://localhost:3000/users/sign_up' to create the first user.
+10. Make sure rails server is running then visit `http://localhost:3000/users/sign_up` to create the first user.
 
 
 
