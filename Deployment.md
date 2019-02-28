@@ -10,7 +10,7 @@ Once you've installed the Heroku CLI, login: `heroku login -i`
 
 Clone the repository: `git clone https://github.com/teamnameundefined/acebook-team-name-undefined.git`
 
-Launch the production app: `heroku open -a acebook-team-undefined`
+Launch the production app to ensure the connection is working: `heroku open -a acebook-team-undefined`
 
 Now you're ready to make changes. Remember to make a new branch.
 
